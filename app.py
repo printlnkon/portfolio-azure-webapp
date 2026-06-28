@@ -6,10 +6,10 @@ app = Flask(__name__)
 @app.get("/")
 def home():
     profile = {
-        "name": "Yuki Minami",
-        "title": "Aspiring Cloud Developer",
+        "name": "Kalfontein Cruz",
+        "title": "Full Stack Developer",
         "bio": "I build simple, useful web experiences and enjoy learning modern cloud tools.",
-        "location": "City, Country",
+        "location": "Malabon City, Philippines",
         "email": "you@example.com",
         "github": "https://github.com/yourusername",
         "linkedin": "https://www.linkedin.com/in/yourusername",
